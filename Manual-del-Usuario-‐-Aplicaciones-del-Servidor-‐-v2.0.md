@@ -12,7 +12,7 @@ Para conocer más sobre el producto Windows Server Core, recomiendo leer la pág
 Las otras versiones de Windows, [Desktop](https://learn.microsoft.com/es-es/windows/whats-new/windows-11-overview) y [Server](https://learn.microsoft.com/es-es/windows-server/get-started/overview), también son reconocidas por _'ads.exe'_.<br>
 <br>
 **<u>Archivo instalador</u>**<br>
-Para instalar la aplicación .exe primero ejecute el instalador _'AplicacionesDelServidor-v2_0-Instalador.exe'_ y siga los pasos del asistente de la instalación.<br>
+Para instalar la aplicación .exe primero ejecute el instalador _'AplicacionesDelServidor-Instalador-2.0.exe'_ y siga los pasos del asistente de la instalación.<br>
 Cuando termine el proceso de instalación ejecute el acceso directo que se encuentra en el Escritorio _'AplicacionesDelServidor.lnk'_ haciendo doble clic sobre el mismo.<br>
 Para desinstalar la aplicación y todos sus ficheros vaya a _'Control Panel\Programs\Programs and Features'_ y haga doble clic sobre _'AplicacionesDelServidor'_, publicador _'Torrentarium'_.<br>
 <br>
