@@ -36,8 +36,8 @@ Los ficheros y directorios son:<pre>
 	 <·> borlndmm.dll               · Librería externa de [Embarcadero Technologies, Inc.](https://www.embarcadero.com/es/company/about-us)<br>
          <·> cc64280mt.dll	        · Librería externa de Embarcadero Technologies, Inc.<br>
 	 <·> rtl280.bpl                 · Librería externa de [Embarcadero Technologies, Inc.](https://www.embarcadero.com/es/company/about-us)<br>
-        <·> vcl280.bpl   	        · Librería externa de Embarcadero Technologies, Inc.<br>
-        <·> vclimg280.bpl	        · Librería externa de Embarcadero Technologies, Inc.<br>
+         <·> vcl280.bpl   	        · Librería externa de Embarcadero Technologies, Inc.<br>
+         <·> vclimg280.bpl	        · Librería externa de Embarcadero Technologies, Inc.<br>
 </pre><br>
 
 Desde la línea de comandos del sistema escriba:<br>
