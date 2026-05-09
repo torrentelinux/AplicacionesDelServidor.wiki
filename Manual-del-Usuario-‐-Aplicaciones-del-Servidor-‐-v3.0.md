@@ -4,7 +4,7 @@
 
 
 **<u>Introducción</u>**<br>
-**AplicacionesDelServidor**, versión 3.0, para Windows.<br>
+**AplicacionesDelServidor**, versión 3.2, para Windows.<br>
 Utilitario Freeware de 64 bits para Windows 64 bits.<br>
 Orientado para la administración de servidores y la gestión de centros de datos.<br>
 Lo hace ideal para correr en [Windows Server Core](https://en.wikipedia.org/wiki/Server_Core) en todas sus versiones.<br>
@@ -12,12 +12,12 @@ Para conocer más sobre el producto Windows Server Core, recomiendo leer la pág
 Las otras versiones de Windows, [Desktop](https://learn.microsoft.com/es-es/windows/whats-new/windows-11-overview) y [Server](https://learn.microsoft.com/es-es/windows-server/get-started/overview), también son reconocidas por _'ads.exe'_.<br>
 <br>
 **<u>Archivo instalador</u>**<br>
-Para instalar la aplicación .exe primero ejecute el instalador _'AplicacionesDelServidor-Instalador-3.0.exe'_ y siga los pasos del asistente de la instalación.<br>
+Para instalar la aplicación .exe primero ejecute el instalador _'AplicacionesDelServidor-Instalador-3.2.exe'_ y siga los pasos del asistente de la instalación.<br>
 Cuando termine el proceso de instalación ejecute el acceso directo que se encuentra en el Escritorio _'AplicacionesDelServidor.lnk'_ haciendo doble clic sobre el mismo.<br>
 Para desinstalar la aplicación y todos sus ficheros vaya a _'Control Panel\Programs\Programs and Features'_ y haga doble clic sobre _'AplicacionesDelServidor'_, publicador _'Torrentarium'_.<br>
 <br>
 **<u>Archivo comprimido</u>**<br>
-Para instalar la aplicación .exe primero descomprima el fichero _'AplicacionesDelServidor-v3_0-binarios-win64.7z'_ en el directorio/carpeta de su elección.<br>
+Para instalar la aplicación .exe primero descomprima el fichero _'AplicacionesDelServidor-v3_2-binarios-win64.7z'_ en el directorio/carpeta de su elección.<br>
 Ejecute _'ads.exe'_ haciendo doble clic sobre el mismo.<br>
 Para desinstalar la aplicación y todos sus ficheros borre el directorio/carpeta por completo que contiene a los archivos abajo mencionados.<br>
 Se utilizó en Windows el programa utilitario 7zFM.exe para crear el archivo comprimido .7z antes mencionado.<br>
@@ -55,5 +55,5 @@ Lea la licencia de uso en:<br>
  * inglés el archivo [.\AplicacionesDelServidor\LICENCIA\LICENSE.txt](https://github.com/torrentelinux/AplicacionesDelServidor/blob/main/LICENCIA/LICENSE.txt)<br>
  
 
-Redactado por Octulio Biletán * Marzo de 2026<br>
+Redactado por Octulio Biletán * Mayo de 2026<br>
 Sitio: https://github.com/torrentelinux/AplicacionesDelServidor/<br>
