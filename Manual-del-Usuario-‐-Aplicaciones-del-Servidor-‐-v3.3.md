@@ -24,10 +24,9 @@ Se utilizó en Windows el programa utilitario 7zFM.exe para crear el archivo com
 En caso de que Usted no cuente con este utilitario, le sugiero que visite el sitio oficial [www.7-zip.org](https://www.7-zip.org/) para descargar el paquete completo en Windows.<br>
 <br>
 Los ficheros y directorios son:<pre>
-	 <·> [[CapturasDePantalla]](https://github.com/torrentelinux/AplicacionesDelServidor/tree/main/Im%C3%A1genes)		· Directorio que contiene archivos imágenes del tipo PNG.<br>
-
+	 <·> [[CapturasDePantalla]](https://github.com/torrentelinux/AplicacionesDelServidor/tree/main/Im%C3%A1genes)	· Directorio que contiene archivos imágenes del tipo PNG.<br>
+	 <·> [[LICENCIA]](https://github.com/torrentelinux/AplicacionesDelServidor/tree/main/LICENCIA)				· Directorio que contiene la licencia del producto (español/inglés).<br>
 	 <·> [Dependencias]			· Directorio que contiene información técnica acerca del producto.<br>
-	 <·> [LICENCIA](https://github.com/torrentelinux/AplicacionesDelServidor/tree/main/LICENCIA)		· Directorio que contiene la licencia del producto (español/inglés).<br>
 	 <·> AplicacionesDelServidor-Win32bit_b.ico<br>
 	 <·> ads.exe<br>
          <·> ads-gui.exe<br>
